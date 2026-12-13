@@ -6,8 +6,8 @@ export const siteConfig = {
 };
 
 export const whatsapp = {
-  number: "212710141872",
-  base: "https://wa.me/212710141872",
+  number: "212707711512",
+  base: "https://wa.me/212707711512",
 };
 
 export function waLink(message: string) {
