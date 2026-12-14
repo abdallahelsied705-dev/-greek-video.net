@@ -30,11 +30,19 @@
 3. Log in and start watching 50,000+ channels.
 
 ## Pages
-- Home: https://greek-video.net/
-- Pricing (Τιμές): https://greek-video.net/times
-- Channels & features (Κανάλια): https://greek-video.net/kanalia
-- Installation (Εγκατάσταση): https://greek-video.net/egkatastasi
-- Contact (Επικοινωνία): https://greek-video.net/epikoinonia
+- [Greek IPTV | 50.000+ Ελληνικά Κανάλια σε 4K](https://greek-video.net): Greek IPTV: 50.000+ ελληνικά & διεθνή κανάλια σε HD & 4K και 200.000+ ταινίες/σειρές. Άμεση ενεργοποίηση, σταθερή ροή, υποστήριξη 24/7 στα ελληνικά.
+- [Τιμές | Greek IPTV](https://greek-video.net/times): Δείτε τις τιμές του Greek IPTV: συνδρομές 3, 6 ή 12 μηνών. Χωρίς δέσμευση, άμεση ενεργοποίηση και υποστήριξη 24/7 στα ελληνικά.
+- [Κανάλια & Χαρακτηριστικά | Greek IPTV](https://greek-video.net/kanalia): Γιατί χιλιάδες Έλληνες επιλέγουν το Greek IPTV: 50.000+ κανάλια, μηδενική διακοπή ροής, ποιότητα HD/4K, πολλαπλές οθόνες και εγγύηση ικανοποίησης.
+- [Συνεργάτες (Reseller) | Greek IPTV](https://greek-video.net/synergates): Γίνετε συνεργάτης Greek IPTV: τιμές reseller, δικό σας πάνελ διαχείρισης, άμεση ενεργοποίηση, χωρίς ελάχιστη παραγγελία και υποστήριξη 24/7 στα ελληνικά.
+- [Blog | Greek IPTV](https://greek-video.net/blog): Οδηγοί, συμβουλές και νέα για το Greek IPTV: εγκατάσταση σε Firestick, Smart TV, λύσεις για buffering και περισσότερα, στα ελληνικά.
+- [Εγκατάσταση | Greek IPTV](https://greek-video.net/egkatastasi): Πώς να εγκαταστήσετε το Greek IPTV σε Smart TV, Apple TV, Android TV, Fire TV, MAG Box, κινητό και tablet. Έτοιμο σε 5 λεπτά.
+- [Επικοινωνία | Greek IPTV](https://greek-video.net/epikoinonia): Επικοινωνήστε με το Greek IPTV μέσω WhatsApp ή email. Υποστήριξη 24/7 και γρήγορη βοήθεια με την παραγγελία ή την εγκατάσταση.
+
+## Blog posts
+- [Τι είναι το IPTV και πώς λειτουργεί; | Greek IPTV](https://greek-video.net/blog/ti-einai-iptv): Οδηγός για αρχάριους: τι είναι το IPTV, πώς λειτουργεί η ροή μέσω internet, τι ταχύτητα και εξοπλισμό χρειάζεστε και γιατί αντικαθιστά τη δορυφορική και καλωδιακή τηλεόραση.
+- [Πώς να εγκαταστήσετε IPTV σε Amazon Firestick / Fire TV | Greek IPTV](https://greek-video.net/blog/iptv-firestick-odigos): Αναλυτικός βήμα-βήμα οδηγός για να ρυθμίσετε IPTV σε Amazon Firestick ή Fire TV, με προτεινόμενες εφαρμογές, ρυθμίσεις δικτύου και λύσεις στα πιο συχνά προβλήματα.
+- [IPTV σε Smart TV Samsung & LG: πλήρης οδηγός | Greek IPTV](https://greek-video.net/blog/iptv-smart-tv-odigos): Πώς να παρακολουθήσετε IPTV σε Smart TV Samsung (Tizen) και LG (webOS), με τις καλύτερες εφαρμογές, ρυθμίσεις εικόνας και λύσεις στα συχνότερα προβλήματα.
+- [Πώς να αποφύγετε το buffering στο IPTV | Greek IPTV](https://greek-video.net/blog/pos-tha-apofygete-buffering-iptv): Πρακτικές, δοκιμασμένες λύσεις για να σταματήσετε τις διακοπές και το buffering στο IPTV: δίκτυο, Wi‑Fi, ρυθμίσεις συσκευής και ποιότητα ροής.
 
 ## Contact
 - WhatsApp: +212 707 711 512
@@ -43,3 +51,12 @@
 ## Notes
 - Language: Greek (el-GR). Audience: Greece, Cyprus, Greek diaspora.
 - A free trial is available on request; no credit card required.
+
+## Optional
+- [Πολιτική Απορρήτου | Greek IPTV](https://greek-video.net/politiki-aporritou)
+- [Όροι Χρήσης | Greek IPTV](https://greek-video.net/oroi-chrisis)
+- [Πολιτική Επιστροφών | Greek IPTV](https://greek-video.net/politiki-epistrofon)
+- [Πολιτική Cookies | Greek IPTV](https://greek-video.net/cookies)
+- [DMCA | Greek IPTV](https://greek-video.net/dmca)
+- [Αποποίηση Ευθυνών | Greek IPTV](https://greek-video.net/apopoiisi-efthinon)
+- [Sitemap](https://greek-video.net/sitemap.xml)
